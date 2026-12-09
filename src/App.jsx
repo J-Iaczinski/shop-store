@@ -5,6 +5,7 @@ import { LogoMarquee } from './components/LogoMarquee';
 import { useEffect, useState } from 'react';
 import { NewArrivals } from './components/NewArrivals';
 import { TopProducts } from './components/TopProducts';
+import { Category } from './components/Category';
 
 function App() {
   const [products, setProducts] = useState([]);
@@ -49,6 +50,7 @@ function App() {
       <LogoMarquee />
       <NewArrivals products={products} loading={loading} error={error} />
       <TopProducts products={products} loading={loading} error={error} />
+      <Category />
     </>
   );
 }

@@ -26,14 +26,17 @@ export function TopProducts({ products, loading, error }) {
           <ul className=" grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {newArrivals.map((product) => (
               <li className="h-full flex flex-col gap-2 " key={product.id}>
-                <div className="bg-olive-200 p-5 rounded-2xl h-64">
+                <div
+                  className="bg-neutral-100 p-5 rounded-2xl h-64 transition-all duration-300 ease-out 
+                          hover:-translate-y-1 hover:shadow-lg cursor-pointer"
+                >
                   <img
                     src={product.image}
                     alt={product.title}
                     className="h-full w-full object-contain"
                   />
                 </div>
-                <div className="flex-1 mt-4 flex flex-col gap-2">
+                <div className="flex-1 mt-4 flex flex-col gap-2 cursor-pointer transition-all duration-900 ease-out hover:underline">
                   <p className="line-clamp-1 font-inter font-medium ">
                     {product.title}
                   </p>
