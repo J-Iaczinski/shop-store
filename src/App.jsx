@@ -6,6 +6,7 @@ import { useEffect, useState } from 'react';
 import { NewArrivals } from './components/NewArrivals';
 import { TopProducts } from './components/TopProducts';
 import { Category } from './components/Category';
+import { CustomerCarroussel } from './components/CustomerCarroussel';
 
 function App() {
   const [products, setProducts] = useState([]);
@@ -51,6 +52,7 @@ function App() {
       <NewArrivals products={products} loading={loading} error={error} />
       <TopProducts products={products} loading={loading} error={error} />
       <Category />
+      <CustomerCarroussel />
     </>
   );
 }

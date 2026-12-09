@@ -22,7 +22,7 @@ function Sparkle({ className }) {
 export function Hero() {
   return (
     <section className="overflow-hidden bg-[#f2f2f2]">
-      <Container className="mx-auto grid max-w-[1280px] grid-cols-1 items-stretch px-20 sm:px-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] lg:px-10">
+      <Container className="mx-auto grid max-w-7xl grid-cols-1 items-stretch px-20 sm:px-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] lg:px-10">
         {/* Text */}
         <div className="relative z-10 min-w-0 py-12 text-center sm:py-14 md:py-16 lg:py-20 lg:text-left">
           <h1
@@ -34,7 +34,7 @@ export function Hero() {
             <span className="block whitespace-nowrap">your style</span>
           </h1>
 
-          <p className="mx-auto mt-5 max-w-[30rem] font-inter text-sm font-light leading-relaxed text-gray-600 sm:text-base lg:mx-0">
+          <p className="mx-auto mt-5 max-w-120 font-inter text-sm font-light leading-relaxed text-gray-600 sm:text-base lg:mx-0">
             Browse through our diverse range of meticulously crafted garments,
             designed to bring out your individuality and cater to your sense of
             style.
@@ -74,7 +74,7 @@ export function Hero() {
         </div>
 
         {/* Image */}
-        <div className="relative mx-auto flex min-h-[350px] w-full min-w-0 items-end justify-center sm:min-h-[400px] md:min-h-[450px] lg:mx-0 lg:min-h-0">
+        <div className="relative mx-auto flex min-h-87.5 w-full min-w-0 items-end justify-center sm:min-h-[400px] md:min-h-[450px] lg:mx-0 lg:min-h-0">
           <Sparkle className="right-[2%] top-[4%] h-10 w-10 sm:h-12 sm:w-12 md:h-14 md:w-14 lg:h-16 lg:w-16" />
 
           <Sparkle className="left-[4%] top-[48%] h-6 w-6 sm:h-7 sm:w-7 md:h-8 md:w-8" />

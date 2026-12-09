@@ -34,7 +34,7 @@ const categories = [
 export function Category() {
   return (
     <Container>
-      <section className="mb-20 rounded-3xl bg-neutral-100 p-5 sm:p-10">
+      <section className="mb-10 rounded-3xl bg-neutral-100 p-5 sm:p-10">
         <h2 className="pb-10 text-center font-archivo text-2xl font-extrabold uppercase tracking-tight text-gray-800/90 sm:text-3xl">
           Browse by dress style
         </h2>
