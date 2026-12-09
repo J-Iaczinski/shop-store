@@ -1,14 +1,14 @@
-import { useState } from 'react';
 import './index.css';
-import { Search } from 'lucide-react';
 import { Navbar } from './components/Navbar';
+import { Hero } from './components/Hero';
 
 function App() {
-  const [count, setCount] = useState(0);
-
   return (
     <>
       <Navbar />
+      <main className="w-full">
+        <Hero />
+      </main>
     </>
   );
 }
