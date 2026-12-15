@@ -7,6 +7,7 @@ import { NewArrivals } from './components/NewArrivals';
 import { TopProducts } from './components/TopProducts';
 import { Category } from './components/Category';
 import { CustomerCarroussel } from './components/CustomerCarroussel';
+import { Footer } from './components/Footer';
 
 function App() {
   const [products, setProducts] = useState([]);
@@ -53,6 +54,7 @@ function App() {
       <TopProducts products={products} loading={loading} error={error} />
       <Category />
       <CustomerCarroussel />
+      <Footer />
     </>
   );
 }

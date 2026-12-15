@@ -65,7 +65,7 @@ export function CustomerCarroussel() {
 
   return (
     <Container>
-      <section className="my-20">
+      <section className="my-20 mb-10">
         <div className="mb-8 flex items-center justify-between">
           <h2 className="font-archivo text-3xl font-extrabold uppercase tracking-tight">
             Our Happy Customers
