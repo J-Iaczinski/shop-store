@@ -1,23 +1,26 @@
-## Here is a todo list of what i need to work:
+## Here is a todo list of what I need to work on:
 
-Components
-[x] NAV BAR
-[x] HERO SECTION
-[X] LOGO SWIPPER
-[X] NEW ARRIVALS
-[X] TOP SELLING
-[X] CATTEGORY BROWSE
-[X] CUSTOMMER SWIPPER
-[] NEWLASTER
-[] FOOTER
+### Components
 
-Pages
-[] Home
-[] Product Page
-[] Cart Page
+- [x] Navbar
+- [x] Hero Section
+- [x] Logo Swiper
+- [x] New Arrivals
+- [x] Top Selling
+- [x] Category Browse
+- [x] Customer Swiper
+- [ ] Newsletter
+- [ ] Footer
 
-Functionalities:
-[X] Get Products from API
-[] Product Page
-[X] Swippers (Customers and Marks)
-[] Add to Cart
+### Pages
+
+- [ ] Home
+- [ ] Product Page
+- [ ] Cart Page
+
+### Functionalities
+
+- [x] Get Products from API
+- [ ] Product Page
+- [x] Swippers (Customers and Brands)
+- [ ] Add to Cart
